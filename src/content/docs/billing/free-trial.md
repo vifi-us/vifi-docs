@@ -35,13 +35,15 @@ ViFi emails you that the trial is ending. If you've already subscribed, the emai
 ## If the trial ends without a subscription
 
 - You can still sign in, read calls, and change settings.
-- Callers to your ViFi number hear a short message that the assistant is temporarily unavailable.
+- While your number is still assigned, callers hear a short message that the assistant is temporarily unavailable.
 - Uploads to the knowledge base, new phone numbers, and texts pause.
 
-Your number and settings are kept.
+Your settings stay available. ViFi emails the business owner before releasing an unpaid trial number. The email lists the business, the last four digits of the number, and the earliest release date. ViFi waits at least seven full days after both the trial ends and the notice goes out.
+
+Once release starts, you can't recover the old number. If you forwarded calls to it, turn off forwarding. When you get a replacement, [update your forwarding](/start-here/forward-your-calls/) and any listings that show your old number.
 
 :::purchase
-Subscribe from **Billing** and everything resumes within a minute.
+To keep the number, activate your plan in **Billing** before the release date in the email. If release has already started, you may need a replacement number.
 :::
 
 :::purchase

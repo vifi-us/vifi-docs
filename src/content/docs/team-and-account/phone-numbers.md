@@ -11,7 +11,7 @@ Open **Channels** in the sidebar. It shows every way customers can reach your ag
 
 The number ViFi assigned during the Setup Guide is shown at the top. Give it out directly, or forward your existing line to it. See [Forward your calls](/start-here/forward-your-calls/).
 
-If it says **No phone number assigned**, the Setup Guide's number step was skipped or is still in progress. Return to **Setup Guide** to pick one. If provisioning failed, the page offers to notify you when the number goes live, and you can email support.
+If it says **No phone number assigned**, check whether you finished the number step in the **Setup Guide**. If your [free trial ended](/billing/free-trial/#if-the-trial-ends-without-a-subscription), check the owner's email for a number release notice. Once release starts, you'll need a replacement number. If provisioning failed, the page offers to notify you when the number goes live, and you can email support.
 
 ::screenshot[The Channels page with the assigned number and the Additional numbers section]
 

@@ -250,7 +250,7 @@
     {
       "category": "Getting started",
       "question": "How do I sign up?",
-      "answer": "Go to app.vifi.us slash register, enter your email and a password or sign in with Google or Apple, verify your email, and give your business name. The setup guide starts right away."
+      "answer": "Go to app.vifi.us slash register, enter your email and a password or sign in with Google or Apple, and verify your email. To create your own business, verify your personal mobile number with the code ViFi texts you, then enter your business name. If you were invited to an existing business, use the invitation link instead."
     },
     {
       "category": "Getting started",
