@@ -53,7 +53,7 @@ If you sign in and don't belong to a workspace yet, you have two choices: join a
 
 - **Confirm your email first.** Until you click the link in the verification email, you can't join or create anything. Use **Resend Verification Email** if it didn't arrive.
 - **You've been invited.** Your invitations come first, each showing the business, your role, and who invited you. Choose **Join**, or **Decline invitation** if it isn't for you. If you really do want a separate business as well, **Create a new business** is underneath.
-- **No invitation yet.** You can create a business straight away: on the website, enter its name and choose **Create Workspace**. Underneath, the **Invited by your employer?** card says: "You don't need to create a business. Ask them to invite *your address* — invitations appear here automatically." If you're waiting to join someone else's business, don't create one: use **Check again** once they've sent the invitation, or **Use a different account** if they invited another address.
+- **No invitation yet.** To create your own business, verify your email and personal phone, enter the business name and choose **Create Workspace**. Underneath, the **Invited by your employer?** card says: "You don't need to create a business. Ask them to invite *your address* — invitations appear here automatically." If you're waiting to join someone else's business, don't create one: use **Check again** once they've sent the invitation, or **Use a different account** if they invited another address.
 - **Your invitation expired.** Invitations last 7 days. Ask the business to invite you again.
 - **Couldn't check your invitations.** A connection problem. Use **Retry**.
 

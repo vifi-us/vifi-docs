@@ -17,7 +17,9 @@ Shows whether Google sign-in is linked to your account. Link it to sign in with 
 
 ## Phone number
 
-Add and verify a mobile number to receive sign-in codes and account alerts by text. ViFi sends a code to confirm the number. Only verified numbers are used, and you can remove the number any time.
+You'll need a verified personal mobile number to [create a business](/start-here/add-a-business/) or [test your agent](/your-agent/test-your-agent/) in the browser. ViFi also checks the owner's verified email and mobile number before assigning a business number.
+
+Choose **Send code**, enter the six-digit code ViFi texts you, then choose **Verify**. If you remove your number, you'll need to verify a number again before you can use those features.
 
 By tapping **Send code** you agree to receive texts from ViFi for sign-in codes, account alerts, and security notifications. Reply STOP to any of them to opt out.
 

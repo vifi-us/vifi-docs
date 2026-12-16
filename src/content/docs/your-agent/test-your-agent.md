@@ -9,6 +9,8 @@ There are two ways to hear your agent without a real customer on the line.
 
 ## From the browser
 
+Verify your email and personal mobile number first. If prompted, select **Verify phone** and enter the six-digit code ViFi sends by text. You also need permission to manage calls.
+
 1. Open **Agent** in the sidebar and find **Test Your Agent**.
 2. Click to start. Allow microphone access when the browser asks.
 3. Talk to the agent exactly as a caller would. Hang up when you're done.
@@ -27,7 +29,7 @@ When the call ends, tap **See what your agent understood** to open the call with
 
 ## From your phone
 
-Call your ViFi number from a phone on the [approved callers](/calls-and-callers/approved-callers/) list. After the trial, any phone works. This is the most realistic test because it goes through the same route as a customer's call.
+Call your ViFi number from a phone on the [approved callers](/calls-and-callers/approved-callers/) list. Once your business is active, you can call from any phone. This is the most realistic test because it goes through the same route as a customer's call.
 
 ## What to check
 

@@ -1,6 +1,6 @@
 ---
 title: Create your account
-description: Sign up, verify your email, and create the workspace for your business.
+description: Sign up, verify your email and mobile number, and create the workspace for your business.
 sidebar:
   order: 2
 ---
@@ -12,6 +12,7 @@ You don't need to create a business. Join theirs from the invitation instead: se
 ## What you'll need
 
 - An email address you can check right away.
+- A personal mobile phone that can receive text messages if you're creating a business.
 - A password of at least ten characters, or a Google or Apple account.
 
 ## Sign up
@@ -29,7 +30,12 @@ Google and Apple sign-in are available. Sign in with Microsoft is built but not 
 
 ## Create your workspace
 
-A workspace is where you set up and manage the AI agent for one business. After you verify your email, enter your **Business Name** and click **Create Workspace**. You become its **Admin**.
+A workspace is where you set up and manage the AI agent for one business. You'll use your own mobile phone to verify your account. You'll choose a separate number for your agent in the Setup Guide.
+
+1. After you confirm your email, enter your **Business Name** and click **Create Workspace**.
+2. If ViFi asks you to verify your phone, choose **Verify phone**. Enter your personal mobile number and select **Send code**.
+3. Enter the six-digit code from the text message and select **Verify**.
+4. Return to **Create Workspace** and try again. You become the workspace **Admin**.
 
 If you run more than one business, you can add a workspace for each and switch between them from the top of the sidebar. See [Add a business](/start-here/add-a-business/).
 
@@ -45,7 +51,7 @@ If you created an account without an invitation and expected to see a workspace,
 
 ViFi can be switched to invite-only mode. If you see this message, you need an invitation to create an account: open the link in your invitation email. To ask for access, email [support@vifi.us](mailto:support@vifi.us).
 
-Invite-only applies to new accounts. Once you have an account and have confirmed your email, you can always create a business.
+Invite-only applies to new accounts. If you already have an account, sign in and follow the steps above to create your own workspace.
 
 ## What happens next
 

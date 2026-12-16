@@ -1,6 +1,6 @@
 ---
 title: Add a business
-description: Anyone with a confirmed ViFi account can add a business. Where to do it, which business opens when you sign in, and the limit on businesses that aren't live yet.
+description: How to verify your account, add a business, and check which businesses count toward your limit.
 sidebar:
   order: 8
 ---
@@ -13,7 +13,7 @@ Don't add one. Adding a business starts a separate set-up with its own agent and
 
 ## Who can add a business
 
-Anyone with a ViFi account and a confirmed email address. You become the new business's Admin and owner, and your other businesses stay as they are.
+Verify your email address and personal mobile number before you add a business. You become the new business's Admin and owner, and your other businesses stay as they are.
 
 If you don't belong to any business yet, you can create one or wait for an invitation. The screen you see after signing in offers both. See [When you sign in without a workspace](/start-here/join-a-workspace/#when-you-sign-in-without-a-workspace).
 
@@ -22,6 +22,7 @@ If you don't belong to any business yet, you can create one or wait for an invit
 1. Open the workspace switcher at the top of the sidebar.
 2. Choose **Create Workspace**.
 3. Enter the **Business Name** and click **Create Workspace**.
+4. If prompted, select **Verify phone**, enter your mobile number, and choose **Send code**. Enter the six-digit code ViFi texts you, select **Verify**, then try creating the workspace again.
 
 The new workspace opens and the Setup Guide starts. See [The Setup Guide, step by step](/start-here/setup-guide/).
 
@@ -29,7 +30,7 @@ The new workspace opens and the Setup Guide starts. See [The Setup Guide, step b
 
 <span class="status-pill status-pill--coming-soon">Coming soon</span>
 
-- **Your first business.** After you confirm your email, the screen says **Set up your business**. Enter the **Business name** and tap **Create your business**. If a business has invited you, its invitation comes first, with **Create a new business** underneath.
+- **Your first business.** After you confirm your email and verify your phone, the screen says **Set up your business**. Enter the **Business name** and tap **Create your business**. If a business has invited you, its invitation comes first, with **Create a new business** underneath.
 - **Another business.** Open **More**, then **Add another business**. If you already have several, it's **Switch business**, then **Create another business**. You can also tap the business name at the top of **Home** and choose **Add another business**.
 
 On the **New business** screen, enter the **Business name** and tap **Create business**. The app opens the new business and starts the Setup guide.
@@ -49,9 +50,9 @@ You can have up to **3** businesses at a time that are still being set up or in 
 - businesses you created that are still being set up, in their trial, or whose trial has ended;
 - businesses like these that you removed in the last 30 days.
 
-Giving a business to another owner doesn't take it off your count.:purchase[ Businesses that have had a paid plan don't count.]
+Giving a business to another owner doesn't take it off your count. A business still in its trial counts until it becomes fully active, even if you've already set up billing.:purchase[ Businesses that have had a paid plan don't count.]
 
-When you reach the limit, ViFi says, for example: "You have 3 businesses that are still being set up or in their trial. Finish setting one up before adding another." If businesses you removed are part of the count, it adds "Businesses you removed in the last 30 days still count." When only removed businesses are holding you back, it says to try again later.
+When you reach the limit, ViFi says, for example: "You have 3 businesses that are new or in their trial. Each one counts toward your limit until it's fully active." If businesses you removed are part of the count, it adds "Businesses you removed in the last 30 days still count." When only removed businesses are holding you back, it says to try again later.
 
 - On the website, **Switch workspace** takes you back to your workspaces.
 - In the app, the businesses being counted are listed under **Not live yet**. Tap one that's still being set up to carry on with its setup.
@@ -59,6 +60,7 @@ When you reach the limit, ViFi says, for example: "You have 3 businesses that ar
 ## Other messages you might see
 
 - **"Please verify your email address before creating a business."** Click the link in your verification email, then try again. In the app: "Confirm your email first."
+- **"Please verify your personal phone by SMS before creating a business."** Use **Verify phone** and follow the steps above.
 - **"You've added several businesses recently."** You can add up to 5 in a day. The message says how long to wait.
 - **"Adding businesses is paused right now. Try again later."** ViFi has paused new businesses for a short while. Nothing is wrong with your account.
 - **"Something else is updating your account. Try again in a moment."** Another change to your account was still being saved. Try again.

@@ -6,11 +6,19 @@ tableOfContents: false
 
 Customer-visible changes, newest first. For what's planned, see [What's coming](/reference/whats-coming/).
 
+## December 2026
+
+**Verify your phone and check your trial number's release date**
+
+- **Creating a business.** Verify your email and personal mobile number before you [create a workspace](/start-here/create-your-account/). ViFi texts you a six-digit code. If you're joining a teammate's business, use their invitation.
+- **Keeping track of a trial number.** If your trial ends without a subscription, check the owner's email for the earliest date ViFi can release the number. You'll have at least seven full days after both the trial ends and ViFi sends the notice. [What happens after your trial](/billing/free-trial/#if-the-trial-ends-without-a-subscription).
+- **Recovering an account.** You still have 30 days to cancel account deletion. An unpaid trial number can be released sooner. [Check the two deadlines](/team-and-account/delete-your-account/).
+
 ## October 2026
 
 **Add a business, decline an invitation**
 
-- **Anyone can add a business.** Any ViFi account with a confirmed email can now create a business, from the workspace switcher or from the screen you see before you have one. You can have up to three at a time that are still being set up or in their trial. See [Add a business](/start-here/add-a-business/).
+- **Add a business.** You can create a business from the workspace switcher or from the screen you see before you have one. You can have up to three at a time that are still being set up or in their trial. See [Add a business](/start-here/add-a-business/).
 - **You open where you left off.** ViFi opens the business you used last, on the website and in the app.
 - **Decline from the email.** Invitation emails have a **Decline this invitation** link. It opens a page that asks you to confirm, and nothing is declined until you do. The invitation page has a **Decline invitation** button too. See [Declining an invitation](/start-here/join-a-workspace/#declining-an-invitation).
 - **A limit on invitations from new businesses.** While a workspace is being set up or in its trial, it can have up to 25 invitations waiting and send up to 20 a day. See [Team and roles](/team-and-account/team-and-roles/).

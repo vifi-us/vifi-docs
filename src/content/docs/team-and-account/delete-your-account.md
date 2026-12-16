@@ -54,10 +54,12 @@ A person reads every message, and most replies go out within one business day. O
 As soon as you ask:
 
 - You're signed out on every device, and your phones stop getting ViFi notifications.
-- Each business that only you use is paused. Your agent stops answering its calls and nobody can sign in to it. Billing stops too, so nothing is charged. Its ViFi number is held for you.
+- Each business that only you use is paused. Your agent stops answering its calls and nobody can sign in to it. Billing stops too, so nothing is charged.
 - ViFi emails you the deletion date, with a **Sign in to cancel** button.
 
-**Changed your mind?** Sign in before that date the way you normally do. That cancels the deletion, brings your paused businesses back as they were, and ViFi emails you to confirm.
+**Check your trial number's deadline.** If you have an unpaid trial number, ViFi may release it before the 30 days are up. Check your email for its earliest release date. ViFi waits at least seven full days after both your deletion request and the notice.
+
+**Changed your mind?** Sign in before the account deletion date to cancel deletion. ViFi restores your paused businesses and emails you to confirm. Once a number's release has started, signing in can't recover that number.
 
 ## What's deleted
 

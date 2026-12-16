@@ -20,6 +20,8 @@ If your business isn't listed, skip the search and enter the name by hand. You'l
 
 ## Step 2: Get your number
 
+Before ViFi assigns a number, the business owner must verify their email and personal mobile number. If someone else owns the business, ask them to complete [verification](/start-here/create-your-account/#create-your-workspace). The number you choose here is the one your agent answers.
+
 1. ViFi suggests an area code based on your business phone. Change it if you like.
 2. Pick one of the available numbers shown.
 
