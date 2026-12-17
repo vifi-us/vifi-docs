@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-The Setup Guide is the checklist ViFi opens after you create a workspace. It has four steps and finishes when your agent completes its first real call. You can leave and come back at any time from **Setup Guide** in the sidebar.
+The Setup Guide opens after you create a workspace. To pick up where you left off, open the same workspace and select **Setup Guide** in the sidebar. If ViFi can't load your saved settings, select **Try again**.
 
 ::screenshot[The Setup Guide with its four steps across the top: Business, Number, Agent, Call]
 
@@ -20,12 +20,15 @@ If your business isn't listed, skip the search and enter the name by hand. You'l
 
 ## Step 2: Get your number
 
-Before ViFi assigns a number, the business owner must verify their email and personal mobile number. If someone else owns the business, ask them to complete [verification](/start-here/create-your-account/#create-your-workspace). The number you choose here is the one your agent answers.
+Before ViFi assigns a number, the business owner must verify their email and personal mobile number. If someone else owns the business, ask them to complete [verification](/start-here/create-your-account/#create-your-workspace). Your agent gets a separate business number.
 
-1. ViFi suggests an area code based on your business phone. Change it if you like.
-2. Pick one of the available numbers shown.
+1. Check the country and area code for your business number. If you see **Phone number setup requires preparation**, follow the instructions there. You can keep setting up your agent while you wait.
+2. If numbers are available, select one and choose **Claim** followed by your number. You can also choose **Pick one for me**.
+3. Wait for **Phone Number Ready**. Use the number shown there for your test call. If someone else claimed your first choice, ViFi may have assigned another number in the same area code.
 
-ViFi sets the number up while you carry on to step 3. This usually takes under a minute. If it's taking longer than usual, the guide says so; if it fails, you'll see a message with a way to contact support.
+Your [free trial](/billing/free-trial/) can start while ViFi connects the number. If you leave this step, return to **Number** to check the same request.
+
+If the request fails, check which number is selected. ViFi keeps your previous choice if it's still available. You can choose another number before selecting **Retry**. If the guide asks you to [contact support](/fix-a-problem/contact-support/), do that before trying again.
 
 :::note
 No payment is needed. During the free trial only [approved callers](/calls-and-callers/approved-callers/) can reach this number, so you can test without strangers calling in.
@@ -50,26 +53,22 @@ Everything on this page was drafted from what ViFi learned in step 1. Read it an
 - **Stay in the loop.** Turn on **Text me a summary after each call** to get a short recap on your phone. Expand it to add email or a daily summary instead.
 
 :::caution[Transfers during the trial]
-Transferring a call to a real person is switched off until you subscribe. Everything else works during the trial. See [Transfers](/your-agent/transfers/).
+During the trial, your agent takes a message when someone asks to speak to a person. See [Transfers](/your-agent/transfers/).
 :::
 
 ::screenshot[Step 3 with the business profile on the left and the agent name, voice and greeting on the right]
 
 ## Step 4: Call your agent
 
-Your own mobile number is already on the approved list, so:
+1. Check **Approved test callers** for the phone you'll call from. Add it if it's missing. You can approve up to three numbers during the trial.
+2. Call your agent's number. Try asking “What time do you close on Friday?” and check the answer against your business hours.
+3. Hang up and wait for **Your agent is live**. If ViFi couldn't save your setup, choose **Retry saving setup**. You don't need to make another call.
 
-1. Call the number shown on the screen from your phone.
-2. Watch the status change from ringing to in progress to completed.
-3. When you hang up, the summary and transcript appear right there.
-
-You can add up to two more approved numbers on this step, for a colleague or a second phone.
-
-The guide completes on its own once a call finishes. If you'd rather skip the test call, use **Finish setup without a test call**. Nothing is blocked either way.
+To skip the call, select **Finish setup without a test call** and wait for **Setup complete**.
 
 ## After the guide
 
-You land on the dashboard with a short "make it yours" checklist: add policies, review the knowledge base, and connect your tools:purchase[, then subscribe]. A good order is in [Your first week](/start-here/first-week-checklist/).
+Select **Continue to dashboard**. Check your workspace name and remaining trial minutes, then use [Your first week](/start-here/first-week-checklist/) to review your agent's answers and connect your tools.
 
 ## Opening the Setup Guide again in the app
 
@@ -81,6 +80,5 @@ The app's **Meet your agent** step also has your agent's **Language**, **Switch 
 
 ## Trouble?
 
-- The number step says it's taking longer than usual: give it a few minutes, then see [Calls aren't reaching ViFi](/fix-a-problem/calls-not-reaching-vifi/).
-- Your call went to voicemail or didn't connect: check that you're calling from a number on the [approved list](/calls-and-callers/approved-callers/).
+- If the number is ready but your call doesn't connect, check the [approved list](/calls-and-callers/approved-callers/), then see [Calls aren't reaching ViFi](/fix-a-problem/calls-not-reaching-vifi/).
 - The agent knew nothing about your business: step 1 may have been skipped. Fill in the profile in [Business profile](/your-agent/business-profile/).

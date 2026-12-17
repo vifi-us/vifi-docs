@@ -21,8 +21,8 @@ If you don't belong to any business yet, you can create one or wait for an invit
 
 1. Open the workspace switcher at the top of the sidebar.
 2. Choose **Create Workspace**.
-3. Enter the **Business Name** and click **Create Workspace**.
-4. If prompted, select **Verify phone**, enter your mobile number, and choose **Send code**. Enter the six-digit code ViFi texts you, select **Verify**, then try creating the workspace again.
+3. If you see **Verify phone**, [verify your personal mobile number](/start-here/create-your-account/#create-your-workspace).
+4. Enter or check the **Business Name** and select **Create Workspace**. If verification interrupted this step, your business name stays on the form.
 
 The new workspace opens and the Setup Guide starts. See [The Setup Guide, step by step](/start-here/setup-guide/).
 
