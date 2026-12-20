@@ -34,6 +34,14 @@ If the request fails, check which number is selected. ViFi keeps your previous c
 No payment is needed. During the free trial only [approved callers](/calls-and-callers/approved-callers/) can reach this number, so you can test without strangers calling in.
 :::
 
+### Check a request for another trial number
+
+If you see **Number request under review**, return to **Number** in this business and select **Check status**. ViFi [reviews additional trial numbers](/billing/free-trial/#if-you-need-another-trial-number) before assigning one.
+
+- **While you wait**, no number is reserved. If you choose **Continue without a number** and finish setup, your trial starts even if you're still waiting for a decision.
+- **After approval**, choose an available number and confirm it. Your first choice may no longer be available. Wait for **Phone Number Ready** before calling.
+- **If your request is declined**, select **Contact support** if you think there's been a mistake.
+
 ## Step 3: Meet your agent
 
 Everything on this page was drafted from what ViFi learned in step 1. Read it and fix anything that's off.
