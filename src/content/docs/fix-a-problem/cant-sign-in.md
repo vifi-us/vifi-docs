@@ -11,7 +11,11 @@ Use **Forgot password?** on the sign-in page. A reset link goes to your email. I
 
 ## "Email verification required"
 
-Your address wasn't verified after sign-up. Sign in to reach the verification screen and click **Resend**. Check spam.
+1. Check your inbox and spam folder for the newest email from ViFi.
+2. If the link says it was already used, try signing in with the same email address. You may have already verified it.
+3. If you still need a link, choose **Resend verification email** on **Check your email**. If you've closed that page, enter your email on the sign-in page and select **Resend**.
+
+Once you've signed in, [verify your personal mobile number](/start-here/create-your-account/#create-your-workspace) before creating a business.
 
 ## "Account temporarily locked"
 

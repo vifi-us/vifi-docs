@@ -8,6 +8,12 @@ Customer-visible changes, newest first. For what's planned, see [What's coming](
 
 ## December 2026
 
+**Pick up where you left off during setup**
+
+- **Signing up.** If the security check fails or expires, choose **Retry** to keep what you've typed. You can also request a fresh verification link from **Check your email**. [Create your account](/start-here/create-your-account/).
+- **Getting your number.** Reopen the [Setup Guide](/start-here/setup-guide/) to check a pending request or retry a failed one on the same trial. Wait for **Phone Number Ready** before you call.
+- **Finishing setup.** If your test call worked but ViFi couldn't save your setup, choose **Retry saving setup**. You don't need to call again.
+
 **Verify your phone and check your trial number's release date**
 
 - **Creating a business.** Verify your email and personal mobile number before you [create a workspace](/start-here/create-your-account/). ViFi texts you a six-digit code. If you're joining a teammate's business, use their invitation.

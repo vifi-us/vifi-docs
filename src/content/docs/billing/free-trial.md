@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-The trial starts when you pick a phone number in the Setup Guide. No card is needed.
+No card is needed. When you claim a number in the [Setup Guide](/start-here/setup-guide/), your trial can start while ViFi connects the line. Wait for **Phone Number Ready** before calling. Retrying a failed number request keeps the same trial and end date.
 
 ## What's included
 
@@ -18,7 +18,7 @@ The trial starts when you pick a phone number in the Setup Guide. No card is nee
 - **Only approved callers get through.** Up to three phone numbers you choose. See [Approved callers](/calls-and-callers/approved-callers/).
 - **No transfers to a person.** The agent takes a message instead. See [Transfers](/your-agent/transfers/).
 
-Both switch on the moment you subscribe.
+These limits stay in place until your paid plan starts.
 
 :::purchase
 ## Subscribing during the trial
