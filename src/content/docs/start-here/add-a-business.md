@@ -45,6 +45,8 @@ In the [ViFi app](/start-here/mobile-app/) <span class="status-pill status-pill-
 
 ## The limit on businesses that aren't live yet
 
+You can get one trial number automatically across all your businesses. Creating another workspace doesn't give you a second automatic number. You can [request another trial number](/start-here/setup-guide/#check-a-request-for-another-trial-number) in the Setup Guide.
+
 You can have up to **3** businesses at a time that are still being set up or in their free trial. The count includes:
 
 - businesses you created that are still being set up, in their trial, or whose trial has ended;

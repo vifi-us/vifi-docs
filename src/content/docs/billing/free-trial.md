@@ -7,6 +7,12 @@ sidebar:
 
 No card is needed. When you claim a number in the [Setup Guide](/start-here/setup-guide/), your trial can start while ViFi connects the line. Wait for **Phone Number Ready** before calling. Retrying a failed number request keeps the same trial and end date.
 
+## If you need another trial number
+
+You can get one trial number automatically across all your businesses. ViFi checks both the person who created the business and its current owner. If either of you has already claimed a trial number or has one on the way, ViFi reviews your request. This also applies if the earlier number was released.
+
+While you wait, ViFi doesn't reserve the number you selected or start a new trial. If your trial is already running, its end date stays the same. [Check your request in the Setup Guide](/start-here/setup-guide/#check-a-request-for-another-trial-number).
+
 ## What's included
 
 - 7 days.

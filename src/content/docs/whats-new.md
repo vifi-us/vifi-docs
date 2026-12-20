@@ -8,6 +8,10 @@ Customer-visible changes, newest first. For what's planned, see [What's coming](
 
 ## December 2026
 
+**Check a request for another trial number**
+
+You can still get your first trial number automatically. If you need another, [check its status in the Setup Guide](/start-here/setup-guide/#check-a-request-for-another-trial-number). After approval, return to the same business to choose and confirm an available number.
+
 **Pick up where you left off during setup**
 
 - **Signing up.** If the security check fails or expires, choose **Retry** to keep what you've typed. You can also request a fresh verification link from **Check your email**. [Create your account](/start-here/create-your-account/).

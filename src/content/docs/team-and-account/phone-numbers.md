@@ -13,6 +13,8 @@ Your assigned number appears under **Your business line**. During a trial, only 
 
 If you see **No phone number assigned** during setup, open **Number** in the [Setup Guide](/start-here/setup-guide/). You can check a pending request or retry a failed one there.
 
+If you see **Number request under review**, [check the request in the Setup Guide](/start-here/setup-guide/#check-a-request-for-another-trial-number). When ViFi approves it, choose and confirm an available number for that business.
+
 If your [free trial ended](/billing/free-trial/#if-the-trial-ends-without-a-subscription), check the owner's email for a number release notice. Once release starts, you'll need a replacement number.
 
 ::screenshot[The Channels page with the assigned number and the Additional numbers section]
