@@ -32,12 +32,14 @@ Google and Apple sign-in are available. Sign in with Microsoft is built but not 
 
 A workspace is where you set up and manage the AI agent for one business. You'll use your own mobile phone to verify your account. You'll choose a separate number for your agent in the Setup Guide.
 
-1. After you confirm your email, select **Verify phone** if your mobile number still needs verification.
+1. Once you've confirmed your email and signed in, select **Verify phone** if prompted. If you see the business form first, enter your **Business Name** and select **Create Workspace**. ViFi will tell you if you still need to verify your phone.
 2. Choose your country, enter your personal mobile number, and select **Send code**.
-3. Enter the six-digit code ViFi texts you and select **Verify**. The code expires in 10 minutes. To request a new one, wait for the countdown to end and select **Resend code**. If the phone number is wrong, choose **Use a different number**.
-4. Enter your **Business Name** and select **Create Workspace**. You become the workspace owner and **Admin**.
+3. Enter the six-digit code from the text message. Select **Verify** in the dialog or **Verify phone** on the setup page.
+4. Enter or check the saved **Business Name** and select **Create Workspace**. You become the workspace owner and **Admin**.
 
-If you already entered your business name before ViFi asked you to verify your phone, check the saved name and select **Create Workspace** again.
+If your phone is already verified, skip the code steps.
+
+**Didn't get a code?** Check the phone number and choose **Use a different number** if it's wrong. Each code expires in 10 minutes. To request a new one, wait for the countdown to end and select **Resend code**.
 
 If you run more than one business, you can add a workspace for each and switch between them from the top of the sidebar. See [Add a business](/start-here/add-a-business/).
 
